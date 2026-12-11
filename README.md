@@ -1,4 +1,4 @@
-<h1 align="center">Shaheen Ahmad</h1>
+<h1 align="center">Shaheen Ahmad Khan</h1>
 
 <p align="center">
   <b>Software Engineer</b><br/>
@@ -33,12 +33,6 @@ These days I focus on **AI-powered applications**: LLM integration, RAG pipeline
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,py,fastapi,nodejs,aws,docker,kubernetes,postgres,mongodb,linux,git&theme=dark&perline=13" alt="Tech stack"/>
 </p>
-
-### Featured work
-
-<!-- Replace with 2–3 real repos. One line each: what it does + the interesting technical part. -->
-- **[project-name](https://github.com/shaheen-ahmad2601/project-name)**: one line on what it does and what makes it technically interesting
-- **[project-name](https://github.com/shaheen-ahmad2601/project-name)**: one line on what it does and what makes it technically interesting
 
 ### Currently
 
