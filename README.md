@@ -16,7 +16,7 @@
 
 ### About
 
-Software engineer with 5+ years of experience building full-stack products, from React and Next.js frontends to Python/FastAPI services running on AWS and Kubernetes.
+Software engineer with 5+ years of experience building full-stack products, from React and Next.js frontends to Python/FastAPI services running on Docker and AWS.
 
 These days I focus on **AI-powered applications**: LLM integration, RAG pipelines, MCP tooling and multi-agent systems, built for real users rather than demos.
 
