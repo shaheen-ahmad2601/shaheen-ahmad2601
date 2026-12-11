@@ -29,6 +29,8 @@ These days I focus on **AI-powered applications**: LLM integration, RAG pipeline
 | **AI / LLM** | LLM APIs · RAG · MCP · Agents |
 | **Data** | PostgreSQL / SQL · MongoDB |
 | **Cloud & DevOps** | AWS · Docker · Kubernetes · Jenkins · Linux · Git |
+| **System Design** | Distributed systems · Microservices · Caching · Message queues · Load balancing · API design |
+| **DSA** | Data structures · Algorithms · Complexity analysis · Problem solving |
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,py,fastapi,nodejs,aws,docker,kubernetes,postgres,mongodb,linux,git&theme=dark&perline=13" alt="Tech stack"/>
